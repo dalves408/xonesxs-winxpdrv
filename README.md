@@ -1,5 +1,7 @@
 # xonesxs-winxpdrv
 
+[![Join the Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/3PEbG27wYU)
+
 A Windows XP driver for wired **Xbox One** and **Xbox Series X|S** controllers.
 
 Microsoft never released Xbox One controller support for XP. This driver adds it for XP SP2 and later, on both **32-bit (x86)** and **XP Professional x64**. The controller shows up two ways, like an Xbox 360 pad does on XP:
